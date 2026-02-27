@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>播放音乐</title>
+</head>
+<body style="text-align:center;margin-top:100px;">
+
+<h2>Music Playing...</h2>
+
+<audio id="audio" autoplay>
+  <source src="生日歌.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+  document.addEventListener('click', function() {
+    document.getElementById('audio').play();
+  });
+</script>
+
+</body>
+</html>
